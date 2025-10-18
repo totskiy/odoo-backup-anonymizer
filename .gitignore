@@ -1,0 +1,6 @@
+*.zip
+*.sql
+/bin
+/dist
+.env
+*.test
